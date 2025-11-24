@@ -1,0 +1,305 @@
+[
+  {
+    "nome": "React",
+    "descricao": "Uma biblioteca JavaScript declarativa, eficiente e flexível para a construção de interfaces de usuário (UI).",
+    "data_criacao": "2013",
+    "link": "https://reactjs.org/",
+    "tags": [
+      "frontend",
+      "biblioteca",
+      "UI/UX",
+      "framework"
+    ]
+  },
+  {
+    "nome": "Go (Golang)",
+    "descricao": "Linguagem de programação de código aberto desenvolvida pela Google, focada em simplicidade, confiabilidade e eficiência.",
+    "data_criacao": "2009",
+    "link": "https://golang.org/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "concorrência",
+      "sistemas"
+    ]
+  },
+  {
+    "nome": "MongoDB",
+    "descricao": "Um banco de dados de documentos NoSQL que oferece alta disponibilidade, escalabilidade horizontal e flexibilidade de esquema.",
+    "data_criacao": "2009",
+    "link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "NoSQL",
+      "documentos",
+      "escalabilidade"
+    ]
+  },
+  {
+    "nome": "Docker",
+    "descricao": "Uma plataforma para desenvolver, enviar e executar aplicativos dentro de contêineres isolados, garantindo consistência entre ambientes.",
+    "data_criacao": "2013",
+    "link": "https://www.docker.com/",
+    "tags": [
+      "devops",
+      "containers",
+      "virtualização",
+      "ferramenta"
+    ]
+  },
+  {
+    "nome": "Kubernetes (K8s)",
+    "descricao": "Um sistema de código aberto para automatizar a implantação, escalonamento e gerenciamento de aplicativos em contêineres.",
+    "data_criacao": "2014",
+    "link": "https://kubernetes.io/",
+    "tags": [
+      "devops",
+      "orquestração",
+      "nuvem",
+      "containers"
+    ]
+  },
+  {
+    "nome": "Vue.js",
+    "descricao": "Um framework progressivo para a construção de interfaces de usuário, conhecido por sua facilidade de integração e curva de aprendizado suave.",
+    "data_criacao": "2014",
+    "link": "https://vuejs.org/",
+    "tags": [
+      "frontend",
+      "framework",
+      "reatividade",
+      "UI/UX"
+    ]
+  },
+  {
+    "nome": "Node.js",
+    "descricao": "Um ambiente de tempo de execução (runtime) para executar código JavaScript no lado do servidor, baseado no motor V8 do Chrome.",
+    "data_criacao": "2009",
+    "link": "https://nodejs.org/",
+    "tags": [
+      "runtime",
+      "backend",
+      "servidor",
+      "assíncrono"
+    ]
+  },
+  {
+    "nome": "Rust",
+    "descricao": "Linguagem de programação de sistemas focada em segurança, velocidade e concorrência, sem coletor de lixo.",
+    "data_criacao": "2010",
+    "link": "https://www.rust-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "sistemas",
+      "performance",
+      "segurança"
+    ]
+  },
+  {
+    "nome": "PostgreSQL",
+    "descricao": "Sistema de gerenciamento de banco de dados objeto-relacional de código aberto, conhecido por sua robustez e extensibilidade.",
+    "data_criacao": "1996",
+    "link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "relacional",
+      "SQL",
+      "open source"
+    ]
+  },
+  {
+    "nome": "Jenkins",
+    "descricao": "Um servidor de automação de código aberto que ajuda a automatizar partes do processo de desenvolvimento de software, como CI/CD.",
+    "data_criacao": "2011",
+    "link": "https://www.jenkins.io/",
+    "tags": [
+      "CI/CD",
+      "automação",
+      "devops",
+      "integração contínua"
+    ]
+  },
+  {
+    "nome": "AWS Lambda",
+    "descricao": "Serviço de computação serverless orientado a eventos da Amazon Web Services (AWS) que executa código em resposta a gatilhos.",
+    "data_criacao": "2014",
+    "link": "https://aws.amazon.com/lambda/",
+    "tags": [
+      "serverless",
+      "computação",
+      "cloud",
+      "FaaS",
+      "AWS"
+    ]
+  },
+  {
+    "nome": "Next.js",
+    "descricao": "Um framework de desenvolvimento web React full-stack que permite renderização do lado do servidor (SSR) e geração de sites estáticos.",
+    "data_criacao": "2016",
+    "link": "https://nextjs.org/",
+    "tags": [
+      "framework",
+      "React",
+      "full-stack",
+      "SSR"
+    ]
+  },
+  {
+    "nome": "Kotlin",
+    "descricao": "Linguagem de programação moderna e concisa que pode ser executada na Máquina Virtual Java (JVM) e é a linguagem preferida para Android.",
+    "data_criacao": "2011",
+    "link": "https://kotlinlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "JVM",
+      "Android",
+      "backend"
+    ]
+  },
+  {
+    "nome": "Terraform",
+    "descricao": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar infraestrutura de forma declarativa e multi-cloud.",
+    "data_criacao": "2014",
+    "link": "https://www.terraform.io/",
+    "tags": [
+      "IaC",
+      "devops",
+      "automação",
+      "multi-cloud"
+    ]
+  },
+  {
+    "nome": "Apache Kafka",
+    "descricao": "Um broker de mensagens distribuído de alto rendimento usado para construir pipelines de dados em tempo real e aplicações de streaming.",
+    "data_criacao": "2011",
+    "link": "https://kafka.apache.org/",
+    "tags": [
+      "mensageria",
+      "streaming",
+      "distribuído",
+      "Big Data"
+    ]
+  },
+  {
+    "nome": "Tailwind CSS",
+    "descricao": "Um framework CSS utility-first, que fornece classes de baixo nível para construir designs personalizados rapidamente.",
+    "data_criacao": "2017",
+    "link": "https://tailwindcss.com/",
+    "tags": [
+      "CSS",
+      "frontend",
+      "framework",
+      "design"
+    ]
+  },
+  {
+    "nome": "Redis",
+    "descricao": "Um armazenamento de estrutura de dados em memória, usado como banco de dados, cache e message broker, conhecido por sua velocidade.",
+    "data_criacao": "2009",
+    "link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "caching",
+      "NoSQL",
+      "chave-valor"
+    ]
+  },
+  {
+    "nome": "Jest",
+    "descricao": "Um framework de testes de JavaScript Delightful, de código aberto, usado principalmente para testes de unidade em aplicações frontend.",
+    "data_criacao": "2014",
+    "link": "https://jestjs.io/",
+    "tags": [
+      "testes",
+      "unitário",
+      "frontend",
+      "automação"
+    ]
+  },
+  {
+    "nome": "Scrum",
+    "descricao": "Um framework ágil para desenvolver, entregar e sustentar produtos complexos através de um ciclo iterativo e incremental.",
+    "data_criacao": "1990",
+    "link": "https://www.scrum.org/",
+    "tags": [
+      "metodologia",
+      "ágil",
+      "gestão de projetos",
+      "desenvolvimento"
+    ]
+  },
+  {
+    "nome": "WebAssembly (Wasm)",
+    "descricao": "Um formato de instrução binária para uma máquina virtual baseada em pilha, projetado como um alvo de compilação para linguagens de alto nível.",
+    "data_criacao": "2017",
+    "link": "https://webassembly.org/",
+    "tags": [
+      "web",
+      "performance",
+      "binário",
+      "padrão"
+    ]
+  },
+  {
+    "nome": "Neo4j",
+    "descricao": "Um banco de dados de grafos nativo de código aberto, projetado para armazenar, gerenciar e analisar dados altamente conectados.",
+    "data_criacao": "2007",
+    "link": "https://neo4j.com/",
+    "tags": [
+      "banco de dados",
+      "grafos",
+      "NoSQL",
+      "relacionamentos"
+    ]
+  },
+  {
+    "nome": "Snowflake",
+    "descricao": "Uma solução de Data Warehouse como serviço (DWaaS) construída para a nuvem, oferecendo escalabilidade e concorrência independentes.",
+    "data_criacao": "2012",
+    "link": "https://www.snowflake.com/",
+    "tags": [
+      "data warehouse",
+      "nuvem",
+      "Big Data",
+      "análise"
+    ]
+  },
+  {
+    "nome": "GraphQL",
+    "descricao": "Uma linguagem de consulta de dados e manipulação para APIs, desenvolvida pelo Facebook como alternativa a arquiteturas REST.",
+    "data_criacao": "2015",
+    "link": "https://graphql.org/",
+    "tags": [
+      "API",
+      "backend",
+      "linguagem de consulta",
+      "serviços"
+    ]
+  },
+  {
+    "nome": "Apache Airflow",
+    "descricao": "Uma plataforma para criar, agendar e monitorar fluxos de trabalho (workflows) programaticamente, utilizada em pipelines de dados complexos.",
+    "data_criacao": "2014",
+    "link": "https://airflow.apache.org/",
+    "tags": [
+      "orquestração",
+      "Big Data",
+      "ETL",
+      "workflow",
+      "devops"
+    ]
+  },
+  {
+    "nome": "Unity",
+    "descricao": "Um poderoso motor de jogos multi-plataforma amplamente usado para desenvolver jogos 2D/3D, simulações e conteúdo de realidade virtual/aumentada.",
+    "data_criacao": "2005",
+    "link": "https://unity.com/",
+    "tags": [
+      "engine",
+      "jogos",
+      "3D",
+      "realidade virtual",
+      "desenvolvimento"
+    ]
+  }
+]
